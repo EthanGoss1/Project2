@@ -55,3 +55,9 @@ if __name__ == "__main__":
           f"Maximum distance: {maximum}\n"
           f"Mean of Hamming distances: {mean:.3f}\n"
           f"Standard deviation of Hamming distances: {stdev:.3f}")
+    
+    """
+    Flipping only one character in the input strings results in ~126 bit difference in the output hash, with a
+    minimum difference of 109 (using the sample pairs). This is strong evidence for the avalanche effect, as
+    small changes to the input string result in large changes to the hash output.
+    """
