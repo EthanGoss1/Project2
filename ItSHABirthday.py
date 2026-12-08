@@ -81,3 +81,12 @@ if __name__ == "__main__":
         average = total / trials
         prediction = math.sqrt(math.pi / 2 * 2 ** n)
         print(f"  n = {n:2}: average {average:.1f} inputs, predicted {prediction:.1f}")
+
+"""
+The birthday bound predicts a collision after about sqrt(pi/2 * 2^n), roughly 1.25 * 2^(n/2)
+inputs. The random-string averages matched this fairly closely: from n = 4 to n = 22 they were
+within about 10% of the prediction (for example, for n = 16, 328 measured vs 321 predicted), and
+the count roughly doubled every time n went up by 2 (which matches 2^(n/2) growth).
+Small n ran slightly high because the formula is only close to exact for large n. The n = 24 
+average (4606 vs 5134) was low, likely because of random variation over only 100 trials.
+"""
